@@ -576,6 +576,12 @@ namespace okaru::wallpaper_picker {
         .onSelectionChanged = [this](std::size_t index, std::string_view) { m_monitorIndex = index; },
     }));
     toolbar->addChild(buildInfoCard(scale));
+    toolbar->addChild(ui::button({
+        .glyph = "x",
+        .variant = ButtonVariant::Ghost,
+        .tooltip = tr("common.actions.close"),
+        .onClick = [this] { close(); },
+    }));
     toolbar->setZIndex(200);
     return toolbar;
   }
