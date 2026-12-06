@@ -2,6 +2,18 @@
 
 Each version has an English and a Spanish section. / Cada versión tiene una sección en inglés y otra en español.
 
+## [1.0.2] - 2026-12-05
+
+### English
+
+#### Features
+- The toolbar has a ✕ to close the picker.
+
+### Español
+
+#### Novedades
+- La barra de herramientas tiene una ✕ para cerrar el selector.
+
 ## [1.0.1] - 2026-11-22
 
 ### English
